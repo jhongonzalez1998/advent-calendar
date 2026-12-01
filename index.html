@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3b101e">
+  <meta name="description" content="24 días, 24 sorpresas y una sola razón detrás de todas: tú.">
+  <title>Nuestro diciembre juntos ❤️</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap');
+    :root{--wine:#3b101e;--wine2:#571d2d;--gold:#d8b779;--cream:#fff8ed;--muted:#d8c6bb}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;color:var(--cream);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 50% 0%,#713346 0,#3b101e 48%,#210912 100%);overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#f7dfb1 1px,transparent 1px),radial-gradient(#f7dfb1 1px,transparent 1px);background-size:71px 71px,113px 113px;background-position:0 0,31px 48px}
+    button{font:inherit}
+    .wrap{max-width:980px;margin:auto;padding:28px 20px 60px;position:relative}
+    .top{text-align:center;padding:32px 0 25px}
+    .kicker{color:var(--gold);letter-spacing:.28em;text-transform:uppercase;font-size:10px}
+    h1{font:600 clamp(38px,7vw,68px)/1.06 'Playfair Display',serif;margin:18px 0 12px}
+    .subtitle{color:#f0dfd2;max-width:510px;margin:0 auto;line-height:1.7;font-size:14px}
+    .signature{font:italic 18px 'Playfair Display',serif;color:var(--gold);margin-top:17px}
+    .progress{max-width:440px;margin:25px auto 0;text-align:left}
+    .progressline{height:4px;background:#ffffff24;border-radius:9px;overflow:hidden;margin-top:9px}
+    .progressfill{height:100%;width:0;background:linear-gradient(90deg,#b98b4e,#f4dfac);transition:width .4s}
+    .progressmeta{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:11px}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:26px auto 0}
+    .door{border:1px solid #d8b77970;border-radius:15px;min-height:125px;background:linear-gradient(145deg,#6a2b3d,#421421);color:var(--cream);cursor:pointer;position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;box-shadow:0 9px 24px #12060a55;transition:transform .2s,border-color .2s}
+    .door:hover:not(:disabled){transform:translateY(-4px);border-color:var(--gold)}
+    .door:disabled{cursor:not-allowed;opacity:.48;filter:saturate(.65)}
+    .door .num{font:600 34px 'Playfair Display',serif;color:var(--gold)}
+    .door .symbol{font-size:19px}
+    .door .hint{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#ead8c7}
+    .door.opened{background:linear-gradient(145deg,#75533c,#48301f)}
+    .door.seen{border-color:#f2d9a4;background:linear-gradient(145deg,#785b39,#4a3324)}
+    .door.seen .hint{color:#f5dfb6}
+    .footer{text-align:center;color:#cdb7aa;font-size:11px;line-height:1.7;margin-top:30px}
+    .modal{position:fixed;inset:0;background:#16070dcc;display:none;align-items:center;justify-content:center;padding:18px;z-index:5}
+    .modal.show{display:flex}
+    .panel{width:min(460px,100%);max-height:90vh;overflow:auto;background:linear-gradient(150deg,#fff9ef,#f1e3d2);color:#44202a;border:1px solid #d8b779;border-radius:22px;padding:30px 25px 25px;text-align:center;box-shadow:0 20px 80px #0009;position:relative;animation:rise .3s ease}
+    @keyframes rise{from{opacity:0;transform:translateY(15px) scale(.98)}to{opacity:1;transform:none}}
+    .close{position:absolute;right:15px;top:12px;border:0;background:transparent;color:#74414d;font-size:25px;cursor:pointer}
+    .modalday{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#9b7650}
+    .modalicon{font-size:34px;margin:17px 0 7px}
+    .panel h2{font:600 30px 'Playfair Display',serif;margin:8px 0 12px}
+    .panel p{font-size:14px;line-height:1.75;color:#63454a;margin:0;white-space:pre-line}
+    .love{font:italic 18px 'Playfair Display',serif;color:#9a654e;margin-top:20px}
+    .note{font-size:10px;color:#a78d7a;margin-top:18px}
+    .surprise-media{display:none;width:100%;max-height:260px;object-fit:cover;border-radius:12px;margin-top:18px}
+    .surprise-link{display:none;margin:18px auto 0;color:#7a3949;font-weight:600;text-decoration:underline}
+    @media(max-width:600px){.wrap{padding:15px 14px 40px}.top{padding:27px 0 15px}.grid{grid-template-columns:repeat(3,1fr);gap:9px}.door{min-height:108px;border-radius:12px}.door .num{font-size:30px}.door .hint{font-size:9px}}
+    @media(min-width:800px){.grid{grid-template-columns:repeat(6,1fr)}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <div class="kicker">Una pequeña magia de diciembre</div>
+      <h1>Nuestro diciembre<br>juntos</h1>
+      <p class="subtitle">24 días, 24 sorpresas y una sola razón detrás de todas: hacerte sonreír y recordarte cuánto te amo.</p>
+      <div class="signature">Con todo mi amor, para ti. ❤️</div>
+      <div class="progress">
+        <div class="progressmeta"><span>Tu aventura navideña</span><span id="progressText">0 de 24 sorpresas abiertas</span></div>
+        <div class="progressline"><div class="progressfill" id="progressFill"></div></div>
+      </div>
+    </header>
+    <section class="grid" id="calendar" aria-label="Calendario de Adviento"></section>
+    <footer class="footer">Hecho especialmente para ti · Diciembre 2026<br>Abre una ventanita cada día. Las sorpresas te están esperando. ✨</footer>
+  </main>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="panel">
+      <button class="close" id="close" aria-label="Cerrar">×</button>
+      <div class="modalday" id="modalDay"></div>
+      <div class="modalicon" id="modalIcon"></div>
+      <h2 id="modalTitle"></h2>
+      <p id="modalText"></p>
+      <img class="surprise-media" id="modalImage" alt="Recuerdo especial">
+      <a class="surprise-link" id="modalLink" target="_blank" rel="noopener noreferrer">Abrir mi sorpresa especial</a>
+      <div class="love">Un día más para celebrar que te tengo. ❤️</div>
+      <div class="note">Una sorpresa preparada con amor, solo para ti.</div>
+    </div>
+  </div>
+
+  <script>
+    /*
+      PERSONALIZACIÓN:
+      - Cambia el texto de bienvenida en el HTML.
+      - Para añadir una foto a un día, pon image: "images/tu-foto.jpg" en ese objeto.
+      - Para añadir un enlace, pon link: "https://..." en ese objeto.
+      - Guarda las imágenes dentro de la carpeta images.
+    */
+    const YEAR = 2026;
+    const STORAGE_KEY = "nuestro-diciembre-juntos-opened-v1";
+
+    const surprises = [
+      {icon:"💌",title:"Una carta para empezar",text:"Quería comenzar diciembre recordándote algo: eres una de las partes más bonitas de mi vida. Preparé este calendario porque mereces sentirte querida no solo en Navidad, sino todos los días. Gracias por ser tú y por compartir tu vida conmigo."},
+      {icon:"📸",title:"Un recuerdo nuestro",text:"Hoy toca recordar una de nuestras fotos favoritas. Cuando la veas, quiero que recuerdes lo bonito que es construir recuerdos contigo. (Puedes añadir una foto especial en este día.)",image:""},
+      {icon:"🤗",title:"Vale por un abrazo sin prisa",text:"Este vale se puede canjear por un abrazo largo, de esos en los que el mundo se detiene un ratito. Sin mirar el celular y sin apuros. Válido cuando tú quieras."},
+      {icon:"🎶",title:"Nuestra canción",text:"Hoy quiero dedicarte una canción. Ponte cómoda, escucha la canción que te voy a compartir y piensa en nosotros. (Añade el enlace a vuestra canción especial.)",link:""},
+      {icon:"🍰",title:"Algo dulce para ti",text:"Hoy tienes un antojo patrocinado por mí: tu postre o dulce favorito. Tú eliges y yo invito. ❤️"},
+      {icon:"🕯️",title:"Una noche acogedora",text:"Esta noche es para nosotros: algo rico para comer, una película que te guste y cero preocupaciones. Yo me encargo de preparar el plan."},
+      {icon:"🌷",title:"Porque mereces flores",text:"Hoy te espera un detalle floral. No hace falta una fecha especial para recordarte lo mucho que me encantas."},
+      {icon:"💆",title:"Vale por un masaje",text:"Canjeable por un masaje relajante hecho por mí. Tú eliges el momento, la música y cuánto dura. Hoy te toca descansar y dejarte consentir."},
+      {icon:"🎥",title:"Un mensaje solo para ti",text:"Hoy hay un video mío esperándote. Quiero que puedas volver a verlo cuando necesites una dosis extra de cariño. (Añade aquí el enlace privado a tu video.)",link:""},
+      {icon:"💄",title:"Un caprichito de belleza",text:"Hoy tienes un pequeño presupuesto para un detalle de maquillaje que te guste. Elige ese producto que llevas mirando o algo nuevo que quieras probar. Yo invito."},
+      {icon:"💗",title:"Diez cosas que amo de ti",text:"Amo tu forma de ser, tu sonrisa, cómo haces especiales los días normales, tu manera de cuidar, tus ocurrencias, tu fuerza, tus abrazos, tus ideas, cómo me haces reír y, sobre todo, amo que seas tú."},
+      {icon:"🍿",title:"Cita de película",text:"Tenemos una cita en casa: tú eliges la película, yo preparo las palomitas y nos olvidamos del resto del mundo por un rato."},
+      {icon:"🧩",title:"Una pista secreta",text:"Pista: piensa en un lugar, una fecha o un momento que tenga una historia especial para nosotros. Cuando lo adivines, te contaré por qué lo guardo con tanto cariño."},
+      {icon:"🍽️",title:"Una cita preparada por mí",text:"Reserva esta fecha para una salida juntos. Yo me encargo de elegir el lugar y organizarlo. Tu única tarea será disfrutar."},
+      {icon:"👗",title:"Algo bonito para ti",text:"Hoy tienes un aporte para esa prenda que te guste. Puede ser una blusa, un accesorio o algo que hayas querido. Quiero verte feliz estrenándolo."},
+      {icon:"✨",title:"Tú eliges el plan",text:"Hoy mandas tú: paseo, café, postre, película o cualquier plan que te haga ilusión. Este vale es para pasar tiempo juntos haciendo algo que disfrutes."},
+      {icon:"🌙",title:"Mis sueños contigo",text:"Cuando pienso en el futuro, me ilusionan las cosas grandes y también las pequeñas: viajar, descubrir lugares, reírnos por tonterías y seguir acompañándonos. Quiero vivir muchos diciembres a tu lado."},
+      {icon:"🍫",title:"Tu antojo favorito",text:"Hoy yo invito ese chocolate, snack o antojito que tanto te gusta. Un detalle pequeño, elegido pensando en ti."},
+      {icon:"📵",title:"Una noche solo para nosotros",text:"Hoy dejamos los celulares a un lado. Quiero escucharte, conversar, reír y disfrutar de estar juntos. Sin distracciones, solo tú y yo."},
+      {icon:"🎁",title:"Un regalito sorpresa",text:"Hay un pequeño regalo físico esperándote. No es por su tamaño, sino porque lo escogí pensando en ti. ¡Ve a buscarlo!"},
+      {icon:"🖼️",title:"Nuestro pequeño álbum",text:"Hoy quiero que recorramos algunas fotos y recordemos todo lo que hemos vivido. Cada imagen guarda una parte de nuestra historia y todavía nos quedan muchísimas por crear."},
+      {icon:"🗺️",title:"Una aventura por descubrir",text:"Tengo una pequeña salida sorpresa planeada. Ponte algo cómodo y déjate llevar: hoy toca crear un recuerdo nuevo juntos."},
+      {icon:"❤️",title:"Antes de Navidad",text:"Si pudiera pedir algo para estas fiestas, sería seguir compartiendo contigo los días buenos, los difíciles y los ordinarios. Porque contigo, hasta lo cotidiano tiene algo especial."},
+      {icon:"🎄",title:"Mi regalo más importante",text:"Feliz Navidad, mi amor. Gracias por cada risa, cada abrazo y cada momento compartido. Mi regalo favorito no cabe en una caja: es poder seguir eligiéndote y construyendo una vida contigo. Te amo."}
+    ];
+
+    const grid = document.getElementById("calendar");
+    const modal = document.getElementById("modal");
+    const openedDays = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]"));
+
+    function getAvailableDay() {
+      const now = new Date();
+      if (now.getFullYear() < YEAR || (now.getFullYear() === YEAR && now.getMonth() < 11)) return 0;
+      if (now.getFullYear() === YEAR && now.getMonth() === 11) return Math.min(24, now.getDate());
+      return 24;
+    }
+
+    function updateProgress() {
+      const count = openedDays.size;
+      document.getElementById("progressText").textContent = `${count} de 24 sorpresas abiertas`;
+      document.getElementById("progressFill").style.width = `${count / 24 * 100}%`;
+    }
+
+    function renderCalendar() {
+      const availableDay = getAvailableDay();
+      surprises.forEach((surprise, index) => {
+        const day = index + 1;
+        const unlocked = day <= availableDay;
+        const seen = openedDays.has(day);
+        const button = document.createElement("button");
+        button.className = `door${unlocked ? " opened" : ""}${seen ? " seen" : ""}`;
+        button.disabled = !unlocked;
+        button.setAttribute("aria-label", unlocked ? `Abrir sorpresa del día ${day}` : `Día ${day}, todavía cerrado`);
+        button.innerHTML = `
+          <span class="symbol">${unlocked ? (seen ? "💝" : surprise.icon) : "🔒"}</span>
+          <span class="num">${String(day).padStart(2, "0")}</span>
+          <span class="hint">${!unlocked ? "Próximamente" : (seen ? "Ya abierto" : "Abrir sorpresa")}</span>`;
+        if (unlocked) button.addEventListener("click", () => showSurprise(index));
+        grid.appendChild(button);
+      });
+      updateProgress();
+    }
+
+    function showSurprise(index) {
+      const surprise = surprises[index];
+      const day = index + 1;
+      document.getElementById("modalDay").textContent = `Día ${String(day).padStart(2, "0")} · Diciembre`;
+      document.getElementById("modalIcon").textContent = surprise.icon;
+      document.getElementById("modalTitle").textContent = surprise.title;
+      document.getElementById("modalText").textContent = surprise.text;
+
+      const img = document.getElementById("modalImage");
+      if (surprise.image) {
+        img.src = surprise.image;
+        img.style.display = "block";
+      } else {
+        img.removeAttribute("src");
+        img.style.display = "none";
+      }
+
+      const link = document.getElementById("modalLink");
+      if (surprise.link) {
+        link.href = surprise.link;
+        link.style.display = "inline-block";
+      } else {
+        link.removeAttribute("href");
+        link.style.display = "none";
+      }
+
+      openedDays.add(day);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify([...openedDays]));
+      updateProgress();
+      modal.classList.add("show");
+      renderDoorState(day);
+    }
+
+    function renderDoorState(day) {
+      const button = grid.children[day - 1];
+      if (!button) return;
+      button.classList.add("seen");
+      button.querySelector(".symbol").textContent = "💝";
+      button.querySelector(".hint").textContent = "Ya abierto";
+    }
+
+    function closeModal() { modal.classList.remove("show"); }
+    document.getElementById("close").addEventListener("click", closeModal);
+    modal.addEventListener("click", event => { if (event.target === modal) closeModal(); });
+    document.addEventListener("keydown", event => { if (event.key === "Escape") closeModal(); });
+
+    renderCalendar();
+  </script>
+</body>
+</html>
